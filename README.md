@@ -1,10 +1,12 @@
-scLLMDA
+# 📌 scLLMDA
 
-This project is built with **Python 3.8.20** and implements the `scLLMDA` model. The main code is organized under the `scLLMDA/` and `gda/` directories. The primary workflow can be executed through the `main.ipynb` notebook.
+**scLLMDA** is a Python-based project (version **3.8.20**) implementing the `scLLMDA` model. The core functionalities are organized under the `scLLMDA/` and `gda/` directories.  
+To run the project, simply execute the `main.ipynb` notebook after setting up the environment.
+
+---
 
 
-
-🛠 Environment Setup
+## 🛠 Environment Setup
 
 It is recommended to use a virtual environment to isolate project dependencies. Follow the steps below to create and activate the environment:
 
