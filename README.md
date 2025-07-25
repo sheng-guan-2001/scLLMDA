@@ -1,6 +1,6 @@
 # scLLMDA
 
-本项目基于 Python 3.8.20 构建，用于实现和运行 `scLLMDA` 模型。该模型及其相关功能封装在 `scLLMDA/` 和 `gda/` 目录中。主流程可通过 `main.ipynb` 运行。
+本项目基于 Python 3.8.20 构建，用于实现和运行 `scLLMDA` 模型。该模型及其相关功能在 `scLLMDA/` 和 `gda/` 目录中。主流程可通过 `main.ipynb` 运行。
 
 
 ## 🛠 环境设置
